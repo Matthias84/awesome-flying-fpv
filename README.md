@@ -2,7 +2,7 @@
 
 <!--lint disable awesome-toc no-repeat-punctuation match-punctuation -->
 
-This is a list of Free Software and Open Hardware dedicated for multicopters as well as airplanes or flying wings. We list esp. established projects with a active community and also some classics that might be legacy but important projects with a lot of mods.
+This is a list of Free Software and Open Hardware dedicated for multicopters as well as airplanes or flying wings. We list esp. established projects with an active community and also some classics that might be legacy but important projects with a lot of mods.
 
 We hope to give you some orientation where to start and present you the full spectrum of open source development on the world of UAVs.
 
@@ -42,7 +42,7 @@ We hope to give you some orientation where to start and present you the full spe
   * [Checklists 📋](#checklists-)
   * [ID Systems 🛂](#id-systems-)
   * [Hacking & Hijacking 🔓](#hacking--hijacking-)
-* [Accesoirs 🪠](#accesoirs-)
+* [Accessories 🪠](#accessories-)
   * [Mobile Apps 📱](#mobile-apps-)
   * [Workbench 🧰](#workbench-)
 * [Legal Information 🏛️](#legal-information-%EF%B8%8F)
@@ -65,9 +65,9 @@ You will find also a lot of spare parts or mods / extensions to commercial vehic
 
 Copters are built using different materials from alu / carbon profiles to CNC cuts to full 3D printed cases and have different configurations for different number of rotors (bi... octo):
 
-* [18650 Micro Foldable](https://www.printables.com/model/1081158-18650-micro-foldable-fpv-drone/) - 3D printed mcirodrone that lasts for 18mins
-* [Sub 250g autonomous drone] - 3D printed bare minimum frame with Liion and GPS
-* [JeNo 5.1"](https://github.com/WE-are-FPV/JeNo-5.1) - Modern carbon wide X-frame with accessoirs
+* [18650 Micro Foldable](https://www.printables.com/model/1081158-18650-micro-foldable-fpv-drone/) - 3D printed microdrone that lasts for 18mins
+* [Sub 250g autonomous drone](https://www.thingiverse.com/thing:6699961) - 3D printed bare minimum frame with Liion and GPS
+* [JeNo 5.1"](https://github.com/WE-are-FPV/JeNo-5.1) - Modern carbon wide X-frame with accessories
 * [Goblin v3](https://www.printables.com/de/model/396395-goblin-fpv-drone) - 3D printed frame, 4S power, 16x16 AIO stack, 2023.
 * [NanoLongRange](https://www.thingiverse.com/thing:4769576) - 3D printed frame with mostly a 18650 Liion cell and a all-in-one board for whoops, 2021.
   * [Discovery Edition](https://www.thingiverse.com/thing:5428365) - Optimized frame with integrated battery holder, 2022.
@@ -94,12 +94,12 @@ Copters are built using different materials from alu / carbon profiles to CNC cu
 
 Traditional RC airplanes are created using balsa wood and foil covered rips for the wings. Commercial models make often use of foam, that you can also cut by CNC and lasers to create wing profiles.  Also fully 3D printed planes are possible, that you glue and strength with carbon roods. There is also a growing community for (commercial) 3D printed models like [Craycle Hobby](https://craycle.com/), [Eclipson airplanes](https://www.eclipson-airplanes.com/),[3D lab print](https://3dlabprint.com/product-category/printable-airplanes/), [Plane Print](https://www.planeprint.com/) , [OWLplane](https://owlplane.com/) or [rc-jetprint.de](https://rc-jetprint.de/en/) using lightweight PLA to save weight.
 
-* [Titandynamics Tornado v2](https://titandynamics.aero/free/p/tornado-v2) - 3D printed 1m modular doublemotor carrier airplane
+* [Titandynamics Tornado v2](https://titandynamics.org/free/p/tornado-v2) - 3D printed 1m modular doublemotor carrier airplane
 * [Merlin V2](https://www.youtube.com/watch?v=HT0NLQdX7Ak) - 3D printed 2.5m efficient longrange doublemotor carrier airplane
 * [HAWk Modular RC Wing Airplane v1](https://www.printables.com/de/model/422806-hawk-modular-rc-wing-airplane) - 3D printed LW-PLA 1m++ pusher / puller wing, full BOM + manual docs, 2023.
 * [V-Tail Aircraft for Long Range FPV & Autonomous Missions - by AeroStuff FPV](https://www.youtube.com/watch?v=sTjXVeo_lpQ) - Use folded depron panels for body and wings for a V-Tail pusher.
 * [Highly Modular Design -1 (HMD1)](https://forum.flitetest.com/index.php?threads/large-modular-uav-design.69987/) - 3D printed ABS V-tail plane for research, 2022.
-* [Ranger V2](https://craycle.com/product/ranger-v2-800-mm-3ch-trainer-stl-file/) - Sub 1m pusher trainer plane, 2022.
+* [Ranger V2](https://craycle.com/ranger-v2-released/) - Sub 1m pusher trainer plane, 2022.
 * [Berkik 3 wing](https://www.youtube.com/watch?v=ZA8fGOzJB10) - 1.3m depron wing ,2021.
 * [LukiSegler](https://www.printables.com/de/model/76098-lukisegler-electric-rc-glider) - Glider, 2021.
 * [SakhWing](https://www.thingiverse.com/thing:4547317) - Drak like fixed wing printed with PETG, 2020.
@@ -150,15 +150,15 @@ Usually brushless DC motors (BLDC) are used for their power and precision. They 
 * [BLheli_S](https://github.com/bitdump/BLHeli) - Popular Firmware for ESCs with fine-grained control.
 * [BlueJay](https://github.com/mathiasvr/bluejay) - BLheli fork, Digital ESC firmware for controlling brushless motors. More features like custom melodies. Since 2020.
 * [AM32-MultiRotor-ESC-FW](https://github.com/am32-firmware/AM32) - DSHOT, telemetry, 2024
-* [MESC FOC ESC](https://github.com/davidmolony/MESC_FOC_ESC) - Open Hardware and Firmware for STM32 basrd ESC.
+* [MESC FOC ESC](https://github.com/davidmolony/MESC_FOC_ESC) - Open Hardware and Firmware for STM32 based ESC.
 * [ESC Configurator](https://github.com/stylesuxx/esc-configurator) - Web app to setup your BLHeli / Bluejay ESC.
-* [PIDtoolbox](https://github.com/bw1129/PIDtoolbox) - tuning your PID settings for max. performance of your specific modell.
+* [PIDtoolbox](https://pidtoolbox.com) - tuning your PID settings for max. performance of your specific model.
 
 ## Flight Control 👨‍✈️
 
-Modern autopilot software require STM32 based boards with F4/F7 chip generation and usually no longer support legacy boards like NAZE32, CC3D, ArduPilot, etc. Most projects are base on Baseflight / Cleanflight firmware and Desktop Configurator.
+Modern autopilot software requires STM32-based boards with F4/F7 chips and usually no longer supports legacy boards like NAZE32 or CC3D. Most projects are base on Baseflight / Cleanflight firmware and Desktop Configurator.
 
-* [INAV](https://github.com/light/inav) - Focus on GPS based flight planning / autonomous flights for wings and copters.
+* [INAV](https://github.com/iNavFlight/inav) - Focus on GPS based flight planning / autonomous flights for wings and copters.
 * [betaflight](https://github.com/betaflight/betaflight) - Focus on racing and agility for wings and copters.
 * [EmuFlight](https://github.com/emuflight/EmuFlight) - Focus on modern algorithms.
 * [dRonin](https://github.com/d-ronin/dronin/) - Supporting Openpilot and other target boards.
@@ -168,11 +168,11 @@ Modern autopilot software require STM32 based boards with F4/F7 chip generation 
 * [HPR-Rocket-Flight-Computer](https://github.com/SparkyVT/HPR-Rocket-Flight-Computer) - High speed rockets firmware
 * [CleanFlight](https://github.com/cleanflight/cleanflight) - Legacy fork of baseflight , stall.
 * [BaseFlight](https://github.com/multiwii/baseflight) - Legacy and oldest FW of the days of Wii gyro hacks and 8bit, stall.
-* [QUICKSILVER firmware](https://github.com/BossHobby/QUICKSILVER) - ?.
-* [Paparazzi UAV](https://github.com/paparazzi/paparazzi) - ?.
+* [QUICKSILVER firmware](https://github.com/BossHobby/QUICKSILVER) - Flight controller firmware for STM32-based boards.
+* [Paparazzi UAV](https://github.com/paparazzi/paparazzi) - Open-source autopilot and ground station for fixed-wing and multirotor aircraft.
 * [LibrePilot](https://github.com/librepilot/LibrePilot) - Stall since 2018.
 * [madflight](https://github.com/qqqlab/madflight) - For Arduino based target boards, different sensors supported, 2024
-* [The Cube Autopilot](https://github.com/proficnc/The-Cube) - FC hardware like the Pixhawk 2, 
+* [The Cube Autopilot](https://github.com/proficnc/The-Cube) - FC hardware like the Pixhawk 2.
 * [Risc V Powering a 3D Printed Drone](https://www.youtube.com/watch?v=TJCeLOiP7lU) - RISCV cpu experiments on DIY quadcopter.
 
 ## RC Transmitters & Handcontroller 🎮
@@ -213,9 +213,9 @@ Hardware and firmware to establish custom radio links. Nowadays usually a bidire
 
 Videotransmitter (VTX) are analog or digital radio transmitter on your drone, which send usually a videostream of your front camera (first person view - FPV) but can also transmit arbitrary information or establish a somewhat regular bidirectional link between the drone and a groundstation which also offers control uplink etc. See also Ground station.
 
-* [OpenHD](https://github.com/OpenHD/Open.HD) - Use 2.4 / 5.8 GHz wifi hardware and SBCs on air and groundside to provide a video and telemetry downlink and an optional control uplink. Try to develop a more efficient dedicated hardware board. [Compare different open digital links](https://openhd.gitbook.io/open-hd/general/openhd-vs-alternatives).
+* [OpenHD](https://github.com/OpenHD/OpenHD) - Use 2.4 / 5.8 GHz wifi hardware and SBCs on air and groundside to provide a video and telemetry downlink and an optional control uplink. Try to develop a more efficient dedicated hardware board. [Compare different open digital links](https://openhd.gitbook.io/open-hd/general/openhd-vs-alternatives).
 * [RubyFPV](https://rubyfpv.com) - Use 2.4 / 5.8 GHz wifi hardware and RPIs to provide a video and telemetry downlink and an optional control uplink. No source provided but plugin system.
-* [Wifibroadcast NG](https://github.com/svpcom/wifibroadcast) - Use 2.4 / 5.8 GHz wifi hardware and RPIs to provide a video and telemetry downlink.
+* [Wifibroadcast NG](https://github.com/svpcom/wfb-ng) - Use 2.4 / 5.8 GHz wifi hardware and RPIs to provide a video and telemetry downlink.
 * [wfb-ng on OpenIPC](https://github.com/OpenIPC/sandbox-fpv) - Wifibroadcast NG on OpenIPC compatible CCTV modules, capable of 120fps or 4k video feeds with telemetry. Existing commercial kits from various vendors (aka. EMAX Wyvern Link, Runcam Wifilink).
 * [DroneBridge](https://github.com/DroneBridge/DroneBridge) - Use 2.4 GHz wifi hardware and RPIs, ESP32 and Android App for bidirectional link, [Comparison](https://dronebridge.gitbook.io/docs/comparison) to the other protocols here.
 * [EZ Wifibroadcast](https://github.com/rodizio1/EZ-WifiBroadcast) - Oldest and first wifi based VTX setup.
@@ -233,16 +233,16 @@ Cameras feed the onboard videotransmitter for downlink or record as DVR with hig
 * [OpenHD on thermal cameras](https://openhd.gitbook.io/open-hd/hardware/cameras) - How to user RPI to read this sensors.
 * [TetraPI](https://github.com/bluegreen-labs/TetraPi) - Multispectra RPI based camera module.
 * [opentrack](https://github.com/opentrack/opentrack) - Use integrated trackers of FPV googles or VR headsets as input.
-* [RC Headtracker](https://github.com/dlktdr/HeadTracker) - Turn camera gimbal when you turn your googles. Based on Arduino and Bluetooth.
+* [RC Headtracker](https://github.com/headtracker/HeadTracker) - Turn camera gimbal when you turn your googles. Based on Arduino and Bluetooth.
 * [STORM32BGC](https://github.com/olliw42/storm32bgc) - Firmware and brushless gimbal controller.
 * [Open Brushless Gimbal](https://www.thingiverse.com/thing:110731) - 2013.
 
 ## GPS 🛰️
 
-Global Navigation Systems like GPS allow to determine the current position of your drone. Consumer GPS modules are cheap, but some can be tweaked to gain better accuracy on postprcessing or live.
+Global Navigation Systems like GPS allow to determine the current position of your drone. Consumer GPS modules are cheap, but some can be tweaked to gain better accuracy on postprocessing or live.
 
 * [GNSS SDR](https://gnss-sdr.org) - Software toolchain to process radio signals of GPS, Baidu, GLONASS that are received by SDR hardware radio backends.
-* [rtklib](https://www.rtklib.com) - Software toolchain to increase precision of GNSS signals by applying realtime or post-processing to eliminate interferences. Signals recorded by SDR or some commercial GPS modules.
+* [rtklib](https://github.com/tomojitakasu/RTKLIB) - Software toolchain to increase precision of GNSS signals by applying realtime or post-processing to eliminate interferences. Signals recorded by SDR or some commercial GPS modules.
 * [Vicon MavLink](https://github.com/bo-rc/ViconMAVLink) - Get indoor positioning via commercial optical systems for a whole drone swarm.
 
 ## Sensors 🌡️
@@ -292,8 +292,7 @@ Sensor values and control information are shared via common serial protocols whi
 * [INAV blackbox tools](https://github.com/iNavFlight/blackbox-tools) - Convert to CSV timeseries files or as visual OSD overlay.
 * [flightlog2x](https://github.com/stronnag/bbl2kml) - Convert blackbox logs of INAV, OpenTX, ... to CSV, GPX, KML and render tracks and trajectory with different performance styles, separate [GUI](https://github.com/stronnag/fl2xui).
 * [UAVLogViewer](https://github.com/ardupilot/uavlogviewer) - Web application for Ardupilot logs.
-* [OSD-subtitles](https://github.com/kristjanbjarni/osd-subtitles) - Render Blackbox logs to OSD as subtitle for synconous plaback with video file.
-* [Dashware](http://www.dashware.net/dashware-download/) - Closed Source OSD rendering for blackbox logs.
+* [OSD-subtitles](https://github.com/kristjanbjarni/osd-subtitles) - Render Blackbox logs to OSD as subtitle for synchronous playback with video file.
 * [PID-Analyzer](https://github.com/Plasmatree/PID-Analyzer) - Read blackbox and tune PID control variables. 
 * [openXsensor](https://github.com/openXsensor/openXsensor) - Convert and alter telemetry protocols.
 * [OpenLog](https://github.com/sparkfun/OpenLog) - With [blackbox](https://github.com/thenickdude/blackbox/) firmware for blackbox data recorder (today usually part of main FC).
@@ -317,7 +316,7 @@ Your FC is focused on realtime control for maneuvers, while additional computers
 * [öchìn CM4](https://github.com/ochin-space/ochin-CM4) - RPI Compute Module carrier board dedicated for FC
 * [APsync](https://ardupilot.org/dev/docs/apsync-intro.html) - Mavlink focused OS for different SBCs.
 * [RPanion](https://www.docs.rpanion.com/software/rpanion-server) - Mavlink focused RPI image.
-* [ROS](https://github.com/ros/ros) - Robot Operating System, to handle more complex and interactive flights.
+* [ROS 2](https://github.com/ros2/ros2) - Robot Operating System 2, to handle more complex and interactive flights.
 * [DroneKit](https://github.com/dronekit/dronekit-python) - Multi platform integration ecosystem including Mavlink radio link.
 
 ## Computer Vision 🤖
@@ -327,10 +326,10 @@ CV is on the processing of what you see at the UAV live image or recordings. Thi
 * [OpenDroneMap](https://www.opendronemap.org/) - Stitch photos to aerial imagery, calc 3D models, ... .
 * [OpenAerialMap](https://github.com/hotosm/OpenAerialMap/) - Share Drone shots for disaster response etc.
 * [DroneDB](https://github.com/DroneDB/DroneDB) - Store and archive drone shots and aerial imagery.
-* [OpenAthena](https://github.com/mkrupczak3/OpenAthena) - Auto GCP detection using markers
+* [OpenAthena](https://github.com/Theta-Limited/OpenAthenaAndroid) - Auto GCP detection using markers
 * [OpenMMS](https://www.openmms.org/) - Mobile mapping system that carries a laser scanner.
 * [BANet](https://github.com/lironui/BANet) - ML segmentation of areas for aerial imagery.
-* [AVCBet](https://github.com/lironui/ABCNet) - ML segmentation of areas for aerial imagery.
+* [ABCNet](https://github.com/lironui/ABCNet) - ML segmentation of areas for aerial imagery.
 * [Faster](https://github.com/mit-acl/faster) - ML let drones learn to avoid obstacles.
 * [Fast-Planner](https://github.com/HKUST-Aerial-Robotics/Fast-Planner) - Learn drones to avoid obstacles on the course.
 * [Autonomous Drone Dodges Obstacles Without GPS](https://hackaday.com/2021/11/03/autonomous-drone-dodges-obstacles-without-gps/) - RPI based CV and route planning and obstacle avoidance.
@@ -347,8 +346,8 @@ CV is on the processing of what you see at the UAV live image or recordings. Thi
 Dedicated drones and toolchains to help on a dedicated topic
 
 * [Sonora Medical Delivery Planes](https://www.peanutbuttertunaspoon.org) - Deliver medical kits to the Mexican outback using RC airplanes
-* [Guiness World record fastest drone build](https://www.youtube.com/watch?v=L_O45iEar4M) - How a 389mph / 626 km/h quadcopter rocket needs to be designed and build. Similar is the [AOSHS5 build](https://www.youtube.com/watch?v=oG2GaSMlfdo) (but only 200mph).
-* [Guiness World record endurance drone build](https://www.youtube.com/watch?v=1lfVKcKQ5BI) - Giant quad that flies 3:12hrs
+* [Guinness World record fastest drone build](https://www.youtube.com/watch?v=L_O45iEar4M) - How a 389mph / 626 km/h quadcopter rocket needs to be designed and build. Similar is the [AOSHS5 build](https://www.youtube.com/watch?v=oG2GaSMlfdo) (but only 200mph).
+* [Guinness World record endurance drone build](https://www.youtube.com/watch?v=1lfVKcKQ5BI) - Giant quad that flies 3:12hrs
 * [Arduino FPV Mini Drone](https://www.instructables.com/Make-a-Tiny-Arduino-Drone-With-FPV-Camera/) - Woodframed mini quad without BLDC and custom RF link around MultiWII
 * [SearchWing](https://www.hs-augsburg.de/searchwing/de/willkommen/) - A Search and Rescue RC airplane for visual inspection of huge areas on sea to rescue people from refugee boats at the EU sea border. Waterproof to land beside the SAR mothership.
 * [Dronecoria](https://dronecoria.org) - Octocopter made from wood as heavy lift to drop seeds.
@@ -373,13 +372,11 @@ The most consumer friendly trainer simulators are commercial, but available for 
 * [jMAVSim](https://github.com/PX4/jMAVSim) - For Mavlink.
 * [JSBsim](https://github.com/JSBSim-Team/jsbsim) - With bindings to Python, Matlab.
 * [GAZEBOsim](https://github.com/gazebosim/gz-sim) - Multi robot.
-* ROS supports simulations like described [by PX4](https://docs.px4.io/master/en/ros/ros2_comm.html).
+* ROS supports simulations like described [by PX4](https://docs.px4.io/main/en/ros/ros2_comm.html).
 
 ### Checklists 📋
 
 Malfunction can have dramatic consequences, as well as your drone can cause massive damages. To avoid unnecessary risks, a step by step protocol and documentation is mandatory for every flight in case you might use your insurance.
-
-#### build power check
 
 #### maiden flight check
 
@@ -396,7 +393,7 @@ We share the airspace with other pilots. RC copters and planes are hard to spot,
 * ADS-B transmitters of airplanes can be received using software defined radios can be realized using cheap USB DVB-T receivers. Can be integrated via radar extensions like [mwp-radar-view](https://github.com/stronnag/mwptools/wiki/mwp-Radar-View), [Ardupilot ADS-B receiver](https://ardupilot.org/copter/docs/common-ads-b-receiver.html) or in OpenHD. Is part of Mavlink protocol and shows up on most GCS.  Can also be viewed online like [adsb-exchange.com](https://globe.adsbexchange.com/).
 * [INAV Radar](https://github.com/OlivierC-FR/ESP32-INAV-Radar) - LORA radio and ESP32 broadcast positions and show it at your OSD.
 * [FormationFlight](https://formationflight.org/getting-started/) - Wifi radio of ESP32 to broadcast position and telemetry and show it at your OSD.
-* [SoftRF](hhttps://github.com/lyusupov/SoftRF/wiki/Nano-Edition) - Nano edition, supports also FLARM and more.
+* [SoftRF](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition) - Nano edition, supports also FLARM and more.
 * [Glidernet](https://www.glidernet.org) - Share FLARM / ADS-B positions online.
 * [Opensky Network](https://opensky-network.org) - Share ADS-B positions online.
 * [Stratux](https://github.com/stratux/stratux) - Share position and course via different radio transmitters.
@@ -410,38 +407,30 @@ Radio links per se are unsafe and can easily be jammed.
 
 * [RFUAV](https://github.com/kitoweeknd/RFUAV) - Radio based drone detection and signal fingerprinting.
 * [Drone Remote ID Monitoring System](https://github.com/cyber-defence-campus/RemoteIDReceiver) - Webfrontend to map DJI drones using their RemoteID.
-* [WTF WJI, UAV CTF?](https://ftp.fau.de/cdn.media.ccc.de/events/camp2023/h264-hd/camp2023-57063-eng-WTF_DJI_UAV_CTF_hd.mp4) - Talk on DJI mini 2 reverse engeniering to bypass manufacturers limitations. Mem dump analysis and crypto keys decryption and radio analysis. About DJI ecosystem and used [open source components](https://www.dji.com/de/opensource) (cccamp23 by Felix Domke).
+* [WTF DJI, UAV CTF?](https://ftp.fau.de/cdn.media.ccc.de/events/camp2023/h264-hd/camp2023-57063-eng-WTF_DJI_UAV_CTF_hd.mp4) - Talk on DJI mini 2 reverse engineering to bypass manufacturers limitations. Mem dump analysis and crypto keys decryption and radio analysis. About DJI ecosystem and used [open source components](https://www.dji.com/de/opensource) (cccamp23 by Felix Domke).
 * [Drone-ID Receiver for DJI OcuSync 2.0](https://github.com/RUB-SysSec/DroneSecurity) - Decoding DJI radio transmissions including DroneID and pilot location with SDR in python
-* [Debugging Microcontrollers ](https://media.ccc.de/v/camp2023-57321-debugging_microcontrollers) - Talk on difficult debugging the PX4 hardware micocontrollers with RTOS NuttX  (cccamp23 by Niklas Hauser).
+* [Debugging Microcontrollers ](https://media.ccc.de/v/camp2023-57321-debugging_microcontrollers) - Talk on difficult debugging the PX4 hardware microcontrollers with RTOS NuttX  (cccamp23 by Niklas Hauser).
 * [5.8GHz video demodulation](https://www.youtube.com/watch?app=desktop&v=rl8ACNnjPFA) - Using hack-rf SDR.
 * [GPS jamming](https://www.researchgate.net/publication/339824302_Effective_GPS_Jamming_Techniques_for_UAVs_Using_Low-Cost_SDR_Platforms) - Use BladeRF SDR with GNUradio to block satellites.
 * [GPS spoofing](https://rnl.ae.utexas.edu/images/stories/files/papers/unmannedCapture.pdf) - Controll others UAVs by faking satellite transmissions from ground.
 * [RemoteID Spammer/Spoofer](https://github.com/jjshoots/RemoteIDSpoofer) - An ESP8266/NodeMCU Drone RemoteID Spoofer
-* [Accoustic drone tracking](https://www.youtube.com/watch?v=cSuV9xzcgXY&feature=youtu.be) - Paper by Fraunhofer IDMT.
+* [Acoustic drone tracking](https://www.youtube.com/watch?v=cSuV9xzcgXY&feature=youtu.be) - Paper by Fraunhofer IDMT.
 * [Robot Vulnerability Database](https://github.com/aliasrobotics/RVD) - CVEs for semi-autonomous machines.
 
-## Accesoirs 🪠
+## Accessories 🪠
 
 With 3D printing it is easy to get useful addons for your equipment and models
 
 * [Delta 5 race timer](https://github.com/scottgchin/delta5_race_timer) - Use 5.8GHz video signals to trigger lap counter.
-  * [RotorHazard](https://github.com/RotorHazard/RotorHazard) - Sucessor with multinode and central RPI server
+  * [RotorHazard](https://github.com/RotorHazard/RotorHazard) - Successor with multinode and central RPI server
 * [Capture The Flag for drones](https://github.com/SeekND/CaptureTheFlag) - Optical system to emulate a flag for close team-fights.
-* Gimbal protection
-* holder & stands
-* actioncam mounts
-* rotor guards
-* ...
 
 ### Mobile Apps 📱
 
-Free and useful applications to use on your mobile device. Might be not nessesarry open source
+Free and useful applications to use on your mobile device. Might not necessarily be open source
 
-* [SpeedyBee](https://www.speedybee.com/speedy-bee-app/) - Is an Appllication for Flight controller parameters settings and blackbox log reader for betaflight, iNAV, emuflight  [Android](https://play.google.com/store/apps/details?id=com.runcam.android.runcambf), [iOS](https://apps.apple.com/us/app/speedybee-app/id1150315028).
-* [BLHeli_32](https://play.google.com/store/apps/details?id=org.blheli.BLHeli_32) - App is for configuring BLHeli_32 ESCs.
-* [FPV Video Channelsorter 5.8GHz](https://play.google.com/store/apps/details?id=florian.felix.flesch.fpvvideochannelsorter) - Sorts the channels for each pilot over the available frequencies.
+* [SpeedyBee](https://www.speedybee.com/speedy-bee-app/) - Is an Application for Flight controller parameters settings and blackbox log reader for betaflight, iNAV, emuflight  [Android](https://play.google.com/store/apps/details?id=com.runcam.android.runcambf), [iOS](https://apps.apple.com/us/app/speedybee-app/id1150315028).
 * [UAV Forecast](https://www.uavforecast.com) - See the weather forecast, GPS satellites, solar activity (Kp), No-Fly Zones and flight restrictions [Android](https://play.google.com/store/apps/details?id=com.uavforecast), [iOS](https://apps.apple.com/us/app/uav-forecast/id1050023752).
-* [Go FPV](https://play.google.com/store/apps/details?id=com.vertile.fpv3d) - A UVC Video Camera display and capture app, built for my DIY First Person View goggles.
 
 ### Workbench 🧰
 
@@ -455,7 +444,7 @@ Depending on the country you live in, the laws and legal rules of airspace may v
 * [Luftfahrt Bundesamt](https://www.lba.de/DE/Drohnen/Drohnen_node.html) - 🇩🇪 Rechtlicher Rahmen.
 * [Deutsche Flugsicherung GmbH](https://www.dfs.de/homepage/de/drohnenflug/) - 🇩🇪 Durchführung von Prüfungen und Zulassungen.
 * [Digitale Plattform Unbemannte Luftfahrt](https://www.dipul.de/homepage/de/) - 🇩🇪 Kartenplattform, mit alternativ [Droniq App](https://play.google.com/store/apps/details?id=de.droniq.droniqapp&hl=de&gl=US).
-* [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/Grundlagen/Frequenzplan/frequenzplan-node.html) - 🇩🇪 Zulässige Sendefrequenzen und -Leistungen.
+* [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Grundlagen/Frequenzplan/start.html) - 🇩🇪 Zulässige Sendefrequenzen und -Leistungen.
 
 * [Urząd Lotnictwa Cywilnego](https://drony.ulc.gov.pl) - 🇵🇱 Urząd Lotnictwa Cywilnego - allows to apply for license in Poland and EU
 * [Bezzałogowe Statki Powietrzne](https://ulc.gov.pl/pl/drony) - 🇵🇱 List of regulations regarding operations of UAV in Poland
@@ -471,27 +460,26 @@ Every hobby makes more fun and progress if you share your ideas and questions to
 
 ### Forums & Social Media
 
-* [rcroups.com](https://rcroups.com) - Most projects offer here support.
+* [rcgroups.com](https://www.rcgroups.com) - Most projects offer here support.
 * [diydrones.com](https://diydrones.com) - Group to most projects, hardware and countries.
 * [rotorbuilds.com](https://rotorbuilds.com) - Recipes to custom builds.
 * [openrcforums.com](https://openrcforums.com) - From the old days till the present working on open modells.
 * [Stackexchange Drones](https://drones.stackexchange.com/) - Is Stack Overflow Q&A for drone building.
-* [reddit \\motorcopter](https://www.reddit.com/r/Multicopter/) - Everything from flights, crashes, repairs, custom mods, ... .
-* [reddit \\RCPlanes](https://www.reddit.com/r/RCPlanes/) - Everything but for RC planes.
+* [reddit /r/Multicopter](https://www.reddit.com/r/Multicopter/) - Everything from flights, crashes, repairs, custom mods, ... .
+* [reddit /r/RCPlanes](https://www.reddit.com/r/RCPlanes/) - Everything but for RC planes.
 * [OscarLiang.com](https://OscarLiang.com) - Important blog with builds and configurations and knowledge.
 * [intofpv.com](https://intofpv.com) - Forum with helpful information about anything FPV related.
 * [INAV fixed wing group](https://inavfixedwinggroup.com/) - Forum, Blog, Builds on fixed wing esp. with INAV compatible autopilot.
 * [fpv-community.de](https://fpv-community.de) - 🇩🇪 Auch Selbstbau.
 * [RC-Network.de](https://RC-Network.de) - 🇩🇪 Über Selbstbau auch von Schiffen und Autos. Sehr umfangreiches [Wiki](https://wiki.rc-network.de/wiki/Hauptseite).
-* [kopterforum.de](https://kopterforum.de) - 🇩🇪 Auch Selbstbau.
 
 ### Video Channels
 
 * [Painless 360](https://www.youtube.com/c/Painless360) - UK builds, mods and configuration basics.
 * [ArxangelRC](https://www.youtube.com/c/ArxangelRC) - BG builds and configurations as well as (a bit) mapping.
 * [Joshua Bardwell](https://www.youtube.com/c/JoshuaBardwell) - US, build and general tips on copters, slogan 'You gonna learn something today'.
-* [PawelSpechalski](https://www.youtube.com/c/Pawe%C5%82Spychalski) - INAV core team, mostly copters, slogan 'Happy Flying'.
-* [Andrew Netwon](https://www.youtube.com/c/AndrewNewtonAustralia) - AU, mostly airplane reviews and build tipps.
+* [Paweł Spychalski](https://www.youtube.com/c/Pawe%C5%82Spychalski) - INAV core team, mostly copters, slogan 'Happy Flying'.
+* [Andrew Newton](https://www.youtube.com/c/AndrewNewtonAustralia) - AU, mostly airplane reviews and build tipps.
 * [Mr. D - Falling with style](https://www.youtube.com/c/MrDFallingwithstyle) - UK, Darren, INAV.
 * [CurryKitten](https://www.youtube.com/c/CurryKitten/) - Reviews, but also OpenHD and ExpressLRS.
 * [MarioFPV](https://www.youtube.com/channel/UCX2UiZjg485tDoq_Yl4Pysw) - OpenHD, RubyFPV, WFG-NG experiments.

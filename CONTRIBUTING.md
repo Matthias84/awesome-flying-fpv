@@ -8,10 +8,10 @@ Please help to keep this list up to date and add more popular solutions
 * focus on open and DIY projects, please no 'how to fly a drone' only content
 * please avoid dupes
 * Prefer direct repo links (if e.g. homepage is linked there, too)
-* Try to avoid commercial stuff (shops, 
+* Try to avoid commercial stuff (shops, ...)
 
 ## No Gos
 
-* Affilate links
+* Affiliate links
 * Paywalls
 * Closed source tech which you cant build / flash on your own
