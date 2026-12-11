@@ -373,7 +373,7 @@ The most consumer friendly trainer simulators are commercial, but available for 
 * [jMAVSim](https://github.com/PX4/jMAVSim) - For Mavlink.
 * [JSBsim](https://github.com/JSBSim-Team/jsbsim) - With bindings to Python, Matlab.
 * [GAZEBOsim](https://github.com/gazebosim/gz-sim) - Multi robot.
-* ROS supports simulations like described [by PX4](https://docs.px4.io/master/en/ros/ros2_comm.html).
+* ROS supports simulations like described [by PX4](https://docs.px4.io/main/en/ros2/user_guide.html).
 
 ### Checklists 📋
 
@@ -408,6 +408,7 @@ We share the airspace with other pilots. RC copters and planes are hard to spot,
 
 Radio links per se are unsafe and can easily be jammed.
 
+* [MAVLink Protocol Explained](https://indeema.com/blog/mavlink-protocol) - The defensive side of MAVLink links, from MAVLink 2 signing with a key per vehicle to encrypting the link underneath.
 * [RFUAV](https://github.com/kitoweeknd/RFUAV) - Radio based drone detection and signal fingerprinting.
 * [Drone Remote ID Monitoring System](https://github.com/cyber-defence-campus/RemoteIDReceiver) - Webfrontend to map DJI drones using their RemoteID.
 * [WTF WJI, UAV CTF?](https://ftp.fau.de/cdn.media.ccc.de/events/camp2023/h264-hd/camp2023-57063-eng-WTF_DJI_UAV_CTF_hd.mp4) - Talk on DJI mini 2 reverse engeniering to bypass manufacturers limitations. Mem dump analysis and crypto keys decryption and radio analysis. About DJI ecosystem and used [open source components](https://www.dji.com/de/opensource) (cccamp23 by Felix Domke).
