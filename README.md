@@ -258,6 +258,7 @@ See [Ardupilot - Optional hardware](https://ardupilot.org/copter/docs/common-opt
 
 Googles have modul bays to support different radio protocols or HDMI input. See also VTX for custom systems which allow you different camera setups.
 
+* [Shramko Analog FPV Link](https://github.com/AndriiShramko/shramko-analog-fpv-link) - Open source software to receive 5,8GHz analog video on DJI Goggles 3 with the goggles' own radio, no extra module (alpha).
 * [DIY Homemade FPV Monitor](https://hackaday.io/project/160893-diy-homemade-fpv-monitor) - 5,8GHz analog display with diversity.
 * [FENIX-rx5808-pro-diversity](https://github.com/JyeSmith/FENIX-rx5808-pro-diversity) - Open Hardware 5,8GHz analog module with diversity for googles.
   * [rx5808 pro divesity](https://github.com/sheaivey/rx5808-pro-diversity)
