@@ -203,6 +203,7 @@ Hardware and firmware to establish custom radio links. Nowadays usually a bidire
 * [Multi Module](https://github.com/pascallanger/DIY-Multiprotocol-TX-Module) - Supports different protocols like FrSky, FlySky, Walkera, Futaba, ... .
 * [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS) - ELRS for long range or better latency. support. flashing some existing hardware, but also provide commercial modules for 868/915 MHz or 2.4 / 5.8 GHz.
   * [ELRS Airport Firmware](https://github.com/ExpressLRS/ExpressLRS/pull/1904) - 2 way link for more complex telemetry downlink.
+  * [MurmurLRS](https://github.com/PotatoSpudowski/MurmurLRS) - Encrypted ExpressLRS fork with Ascon-128 packet encryption and keyed frequency hopping.
 * [mLRS](https://github.com/olliw42/mLRS) - Mavlink compatible LRS.
 * [openLRSng](https://github.com/openLRSng/openLRSng) - Next generation of OpenLRS, stall since 2018.
 * [Raven LRS](https://github.com/RavenLRS/raven) - Lora based, 2019.
